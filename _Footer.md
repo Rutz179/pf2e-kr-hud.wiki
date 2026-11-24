@@ -1,0 +1,1 @@
+[Install](https://github.com/Rutz179/pf2e-kr-hud/releases/latest/download/module.json) · [Releases](https://github.com/Rutz179/pf2e-kr-hud/releases) · [Issues](https://github.com/Rutz179/pf2e-kr-hud/issues) · [Discord](https://discord.gg/bB7Ca666Bv)
